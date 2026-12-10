@@ -1,0 +1,1 @@
+🚧 Work in Progress: NexaCart is currently under active development. The project is not yet complete, and features, APIs, and database structures may change during development.
