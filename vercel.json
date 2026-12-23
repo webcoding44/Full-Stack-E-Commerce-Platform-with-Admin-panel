@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "front-end": {
+      "root": "Front-End",
+      "framework": "nextjs"
+    },
+    "back-end": {
+      "root": "Back-End"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/products", "destination": { "service": "front-end" } },
+    { "source": "/api/search", "destination": { "service": "front-end" } },
+    { "source": "/api", "destination": { "service": "back-end" } },
+    { "source": "/api/(.*)", "destination": { "service": "back-end" } },
+    { "source": "/(.*)", "destination": { "service": "front-end" } }
+  ]
+}
