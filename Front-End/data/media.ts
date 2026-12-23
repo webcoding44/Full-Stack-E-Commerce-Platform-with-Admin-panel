@@ -1,0 +1,24 @@
+/**
+ * Demo photography (Pexels). Each category has its own pool so imagery always matches the category.
+ * Swap `pexels()` for your CDN/asset resolver when connecting a real catalogue.
+ */
+export const pexels = (id: number, width = 900): string =>
+  `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${width}`;
+
+export const imagePools: Record<string, number[]> = {
+  electronics: [5269699, 7772548, 3394650, 3394665, 3394654, 3081173],
+  laptops: [6968164, 3747070, 6611936, 34804001, 1466609, 19055620],
+  smartphones: [7821755, 14988552, 12741171, 18386858, 18386862],
+  fashion: [1464625, 994523, 9367504, 16390585, 7679798, 615003],
+  shoes: [1456733, 12628400, 39525839, 7857501, 13807630, 38914244],
+  watches: [190819, 16739804, 3809175, 8968349, 31642726, 25052866],
+  "home-living": [6952339, 15625988, 5849392, 26598694, 6707631, 32455343],
+  furniture: [1647662, 6265943, 20418771, 7195585, 6969778, 7195557],
+  beauty: [12969358, 13534508, 16008945, 40949045],
+  sports: [1178525, 5015514, 6395044, 10771780, 7010133, 2108809],
+  gaming: [12719135, 7862390, 4523006, 7862350, 9409819, 7887636],
+  books: [18847269, 433333, 8762862, 11340666, 5009160, 9291615],
+  toys: [8111253, 27403981, 4399350, 8111257, 38781114, 9196725],
+  kitchen: [30946801, 38418429, 32355737, 4816264, 30946798, 4816319],
+  automotive: [41120965, 39488526, 38712727, 40448555, 31352889, 39934722],
+};
